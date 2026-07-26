@@ -24,8 +24,7 @@ data/processed/*.parquet
 data/raw/*.parquet
 outputs/*.png
 outputs/*.html
-
-# Jupyter Notebook checkpoints
+*.ipynb
 .ipynb_checkpoints/
 
 # VS Code
